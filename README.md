@@ -9,4 +9,4 @@ branch, push it, and open a pull request on GitHub.
 
 ## Getting started
 
-Clone the repo and take a look arround.
+Clone the repo and take a look around.
